@@ -69,3 +69,4 @@ The plugin reports its processing latency to the host, and most DAWs compensate 
 Native Instruments and Driver are trademarks of Native Instruments GmbH. This page is an independent quick-start reference and is not affiliated with or endorsed by Native Instruments.
 
 <!-- m:7c35d70a68 -->
+
